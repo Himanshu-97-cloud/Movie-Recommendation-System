@@ -54,18 +54,16 @@ datasets/
 **4. Start the FastAPI backend**
 
 ```bash
-uvicorn api:app --reload
+uvicorn app:app --reload
 ```
 
-Replace `api` with your FastAPI file name (without `.py`) if different.
 
 **5. Start the Streamlit app in another terminal**
 
 ```bash
-streamlit run app.py
+streamlit run ui.py
 ```
 
-Replace `app.py` with your Streamlit file name if different.
 
 Open the Streamlit URL shown in your terminal, select a movie, and click **Get Recommendations**.
 
