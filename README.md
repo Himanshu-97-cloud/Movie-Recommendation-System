@@ -31,7 +31,7 @@ CineMatch is a content-based movie recommendation system built with **Python, St
 **1. Clone the repository**
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Himanshu-97-cloud/Movie-Recommendation-System
 cd <your-project-folder>
 ```
 
